@@ -1,0 +1,4 @@
+﻿# Ignore large release artifacts
+*.exe
+*.apk
+/dist/
